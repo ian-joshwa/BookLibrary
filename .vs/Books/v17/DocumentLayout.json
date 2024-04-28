@@ -3,24 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\Joshwa\\source\\repos\\Books\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{41FD6B38-F557-4671-B191-E495CCC24CBC}|Books\\Books.csproj|c:\\users\\joshwa\\source\\repos\\books\\books\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{41FD6B38-F557-4671-B191-E495CCC24CBC}|Books\\Books.csproj|solutionrelative:books\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41FD6B38-F557-4671-B191-E495CCC24CBC}|Books\\Books.csproj|c:\\users\\joshwa\\source\\repos\\books\\books\\areas\\admin\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41FD6B38-F557-4671-B191-E495CCC24CBC}|Books\\Books.csproj|solutionrelative:books\\areas\\admin\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{41FD6B38-F557-4671-B191-E495CCC24CBC}|Books\\Books.csproj|c:\\users\\joshwa\\source\\repos\\books\\books\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{41FD6B38-F557-4671-B191-E495CCC24CBC}|Books\\Books.csproj|solutionrelative:books\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{41FD6B38-F557-4671-B191-E495CCC24CBC}|Books\\Books.csproj|c:\\users\\joshwa\\source\\repos\\books\\books\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{41FD6B38-F557-4671-B191-E495CCC24CBC}|Books\\Books.csproj|solutionrelative:books\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{41FD6B38-F557-4671-B191-E495CCC24CBC}|Books\\Books.csproj|c:\\users\\joshwa\\source\\repos\\books\\books\\wwwroot\\js\\account.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{41FD6B38-F557-4671-B191-E495CCC24CBC}|Books\\Books.csproj|solutionrelative:books\\wwwroot\\js\\account.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41FD6B38-F557-4671-B191-E495CCC24CBC}|Books\\Books.csproj|c:\\users\\joshwa\\source\\repos\\books\\books\\areas\\customer\\views\\home\\account.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{41FD6B38-F557-4671-B191-E495CCC24CBC}|Books\\Books.csproj|solutionrelative:books\\areas\\customer\\views\\home\\account.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{41FD6B38-F557-4671-B191-E495CCC24CBC}|Books\\Books.csproj|c:\\users\\joshwa\\source\\repos\\books\\books\\areas\\customer\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{41FD6B38-F557-4671-B191-E495CCC24CBC}|Books\\Books.csproj|solutionrelative:books\\areas\\customer\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{41FD6B38-F557-4671-B191-E495CCC24CBC}|Books\\Books.csproj|c:\\users\\joshwa\\source\\repos\\books\\books\\areas\\customer\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{41FD6B38-F557-4671-B191-E495CCC24CBC}|Books\\Books.csproj|solutionrelative:books\\areas\\customer\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{41FD6B38-F557-4671-B191-E495CCC24CBC}|Books\\Books.csproj|c:\\users\\joshwa\\source\\repos\\books\\books\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{41FD6B38-F557-4671-B191-E495CCC24CBC}|Books\\Books.csproj|solutionrelative:books\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,69 +34,80 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Joshwa\\source\\repos\\Books\\Books\\Program.cs",
-              "RelativeDocumentMoniker": "Books\\Program.cs",
-              "ToolTip": "C:\\Users\\Joshwa\\source\\repos\\Books\\Books\\Program.cs",
-              "RelativeToolTip": "Books\\Program.cs",
-              "ViewState": "AQIAAAkAAAAAAAAAAAAAABAAAABRAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-03-14T13:57:17.048Z",
+              "DocumentIndex": 0,
+              "Title": "site.js",
+              "DocumentMoniker": "C:\\Users\\Joshwa\\source\\repos\\Books\\Books\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "Books\\wwwroot\\js\\site.js",
+              "ToolTip": "C:\\Users\\Joshwa\\source\\repos\\Books\\Books\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "Books\\wwwroot\\js\\site.js",
+              "ViewState": "AQIAACMAAAAAAAAAAAAQwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2024-04-18T13:24:52.146Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "C:\\Users\\Joshwa\\source\\repos\\Books\\Books\\Areas\\Admin\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "Books\\Areas\\Admin\\Controllers\\BookController.cs",
+              "ToolTip": "C:\\Users\\Joshwa\\source\\repos\\Books\\Books\\Areas\\Admin\\Controllers\\BookController.cs",
+              "RelativeToolTip": "Books\\Areas\\Admin\\Controllers\\BookController.cs",
+              "ViewState": "AQIAAGsAAAAAAAAAAAAuwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-18T09:04:30.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "C:\\Users\\Joshwa\\source\\repos\\Books\\Books\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "Books\\Views\\Shared\\_Layout.cshtml",
               "ToolTip": "C:\\Users\\Joshwa\\source\\repos\\Books\\Books\\Views\\Shared\\_Layout.cshtml",
               "RelativeToolTip": "Books\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AQIAABIAAAAAAAAAAAAAABwAAAAdAAAA",
+              "ViewState": "AQIAABgAAAAAAAAAAAAAAC8AAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-03-14T13:41:51.562Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "site.css",
-              "DocumentMoniker": "C:\\Users\\Joshwa\\source\\repos\\Books\\Books\\wwwroot\\css\\site.css",
-              "RelativeDocumentMoniker": "Books\\wwwroot\\css\\site.css",
-              "ToolTip": "C:\\Users\\Joshwa\\source\\repos\\Books\\Books\\wwwroot\\css\\site.css",
-              "RelativeToolTip": "Books\\wwwroot\\css\\site.css",
-              "ViewState": "AQIAAAsAAAAAAAAAAAAAAB0AAAAFAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2024-03-14T13:39:36.543Z"
+              "WhenOpened": "2024-04-18T08:52:21.666Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\Joshwa\\source\\repos\\Books\\Books\\Areas\\Customer\\Views\\Home\\Index.cshtml",
-              "RelativeDocumentMoniker": "Books\\Areas\\Customer\\Views\\Home\\Index.cshtml",
-              "ToolTip": "C:\\Users\\Joshwa\\source\\repos\\Books\\Books\\Areas\\Customer\\Views\\Home\\Index.cshtml",
-              "RelativeToolTip": "Books\\Areas\\Customer\\Views\\Home\\Index.cshtml",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAFAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-03-14T13:35:06.51Z"
+              "Title": "account.js",
+              "DocumentMoniker": "C:\\Users\\Joshwa\\source\\repos\\Books\\Books\\wwwroot\\js\\account.js",
+              "RelativeDocumentMoniker": "Books\\wwwroot\\js\\account.js",
+              "ToolTip": "C:\\Users\\Joshwa\\source\\repos\\Books\\Books\\wwwroot\\js\\account.js",
+              "RelativeToolTip": "Books\\wwwroot\\js\\account.js",
+              "ViewState": "AQIAADcAAAAAAAAAAAAYwE0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2024-04-17T18:22:01.862Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
+              "Title": "Account.cshtml",
+              "DocumentMoniker": "C:\\Users\\Joshwa\\source\\repos\\Books\\Books\\Areas\\Customer\\Views\\Home\\Account.cshtml",
+              "RelativeDocumentMoniker": "Books\\Areas\\Customer\\Views\\Home\\Account.cshtml",
+              "ToolTip": "C:\\Users\\Joshwa\\source\\repos\\Books\\Books\\Areas\\Customer\\Views\\Home\\Account.cshtml",
+              "RelativeToolTip": "Books\\Areas\\Customer\\Views\\Home\\Account.cshtml",
+              "ViewState": "AQIAADMAAAAAAAAAAAAAAD8AAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-14T17:18:38.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "HomeController.cs",
               "DocumentMoniker": "C:\\Users\\Joshwa\\source\\repos\\Books\\Books\\Areas\\Customer\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "Books\\Areas\\Customer\\Controllers\\HomeController.cs",
               "ToolTip": "C:\\Users\\Joshwa\\source\\repos\\Books\\Books\\Areas\\Customer\\Controllers\\HomeController.cs",
               "RelativeToolTip": "Books\\Areas\\Customer\\Controllers\\HomeController.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAATAAAA",
+              "ViewState": "AQIAAIYAAAAAAAAAAAAiwK8AAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-03-14T13:31:16.938Z"
+              "WhenOpened": "2024-04-14T17:12:34.974Z"
             }
           ]
         }

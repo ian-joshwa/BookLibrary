@@ -1,0 +1,103 @@
+﻿@using Microsoft.AspNetCore.Identity
+
+@inject SignInManager<ApplicationUser> signinManager;
+@inject UserManager<ApplicationUser> usermanager;
+
+@{
+    var currentUser = await usermanager.GetUserAsync(User);
+}
+
+
+<header>
+
+    <div class="top-nav">
+
+        <div class="top-nav-left">
+            <div>
+                <i class="bi bi-geo-alt"></i>
+                <p>Pakistan, Punjab</p>
+            </div>
+            <div>
+                <i class="bi bi-telephone"></i>
+                <p>+92 333 3333333</p>
+            </div>
+        </div>
+        <div class="top-nav-right">
+            <div>
+                <p>English</p>
+                <i class="bi bi-chevron-down"></i>
+            </div>
+            <div>
+                <i class="bi bi-facebook"></i>
+                <i class="bi bi-twitter"></i>
+                <i class="bi bi-instagram"></i>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="mid-nav">
+        <div class="mid-nav-left">
+            <a href="/" class="web-heading">e-books<span>.</span></a>
+        </div>
+        <div class="mid-nav-right">
+            <div class="mnr">
+                <i class="bi bi-cart-check"></i>
+                <div class="mid-nav-div-inner">
+                    <p>Books</p>
+                    <p>Checked In</p>
+                </div>
+            </div>
+
+            <div class="line-vr"></div>
+
+            @if (signinManager.IsSignedIn(User))
+            {
+
+                <a class="login-link" href="/Customer/Home/Account">
+
+                    <div class="mnr-login">
+                        <div class="profile-pic">
+                            @if(currentUser.ProfilePic == null)
+                            {
+                                <img src="/ProfileImages/user.png" />
+                            }
+                            else
+                            {
+                                <img src="@currentUser.ProfilePic" />
+                            }
+                        </div>
+                        
+                    </div>
+
+                </a>
+                
+            }
+            else
+            {
+                <a class="login-link" asp-area="Identity" asp-page="/Account/Login">
+
+                    <div class="mnr">
+                        <i class="bi bi-person"></i>
+                        <div class="mid-nav-div-inner">
+                            <p>Login</p>
+                            <p>Account</p>
+                        </div>
+                    </div>
+
+                </a>
+            }
+
+        </div>
+
+    </div>
+
+    <div class="bottom-nav">
+        <div>
+            <a href="/">Home</a>
+            <a href="/Admin/Book/Index">Books</a>
+            <a href="/Admin/Category/Index">Categories</a>
+        </div>
+    </div>
+
+</header>

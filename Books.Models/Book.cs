@@ -14,12 +14,17 @@ namespace Books.Models
         public string BookName { get; set; }
 
         [Required]
+        public string Author { get; set; }
+
+        [Required]
+        public string Description { get; set; }
+
+        [Required]
         [DisplayName("Publish Year")]
         public int PublishYear { get; set; }
 
         [Required]
-        [DisplayName("Cover Price")]
-        public int CoverPrice { get; set; }
+        public int BookQuantity { get; set; }
 
         public int CategoryId { get; set; }
 
@@ -28,7 +33,6 @@ namespace Books.Models
 
         [ValidateNever]
         public string Image { get; set; }
-        public bool Status { get; set; }
 
     }
 }

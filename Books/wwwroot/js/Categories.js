@@ -1,12 +1,11 @@
 ﻿let categoriesTable;
+
 $(document).ready(function () {
     categoriesTable = $('#CategoryTable').DataTable({
-
         "ajax": {
-            "url" : "/Admin/Category/GetCategories"
+            "url": "/Admin/Category/GetCategories"
         },
         "columns": [
-
             { "data": "name" },
             {
                 "data": "categoryId",
@@ -15,20 +14,13 @@ $(document).ready(function () {
                     return `
                         <a class="btn btn-primary" href="/Admin/Category/EditCategory?id=${data}">Edit</a>
                         <a class="btn btn-danger" onclick=RemoveCategory("/Admin/Category/Delete/${data}")>Delete</a>
-                    `
+                    `;
 
                 }
-
             }
-
-
         ]
-
-
-
     });
 });
-
 
 
 function RemoveCategory(url) {
@@ -44,23 +36,28 @@ function RemoveCategory(url) {
     }).then((result) => {
         if (result.isConfirmed) {
 
-            $.ajax({
+            var httpXml = new XMLHttpRequest();
 
-                url: url,
-                type: 'DELETE',
-                success: function (data) {
+            httpXml.onreadystatechange = () => {
 
-                    if (data.success) {
+                if (httpXml.readyState == 4 && (httpXml.status >= 200 && httpXml.status < 400)) {
+
+                    var result = JSON.parse(httpXml.responseText);
+
+                    if (result.success) {
                         categoriesTable.ajax.reload();
-                        toastr.success(data.message);
+                        toastr.success(result.message);
                     }
                     else {
-                        toastr.error(data.message);
+                        toastr.error(result.message);
                     }
 
                 }
 
-            })
+            }
+
+            httpXml.open('DELETE', url, true);
+            httpXml.send();
 
 
         }

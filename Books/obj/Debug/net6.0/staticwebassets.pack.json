@@ -5,8 +5,24 @@
       "PackagePath": "staticwebassets\\Books.bundle.scp.css"
     },
     {
-      "Id": "C:\\Users\\Joshwa\\source\\repos\\Books\\Books\\wwwroot\\BookImages\\8a473d98-f283-4561-8a31-ef845414cd0d-American_gods Neil Gaiman 2001.jpg",
-      "PackagePath": "staticwebassets\\BookImages\\8a473d98-f283-4561-8a31-ef845414cd0d-American_gods Neil Gaiman 2001.jpg"
+      "Id": "C:\\Users\\Joshwa\\source\\repos\\Books\\Books\\wwwroot\\BookImages\\0fb849af-3b68-47e2-88ba-49cd8cd5e28a-The_Great_Gatsby_F Scott Fitzgerald_1925_Retouched.jpg",
+      "PackagePath": "staticwebassets\\BookImages\\0fb849af-3b68-47e2-88ba-49cd8cd5e28a-The_Great_Gatsby_F Scott Fitzgerald_1925_Retouched.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Joshwa\\source\\repos\\Books\\Books\\wwwroot\\BookImages\\3418abc1-6ba5-4119-89d9-9ca392d03ae5-Dune-Frank_Herbert_(1965)_First_edition.jpg",
+      "PackagePath": "staticwebassets\\BookImages\\3418abc1-6ba5-4119-89d9-9ca392d03ae5-Dune-Frank_Herbert_(1965)_First_edition.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Joshwa\\source\\repos\\Books\\Books\\wwwroot\\BookImages\\74a89d99-72ba-40b9-a90b-db2454810457-American_gods Neil Gaiman 2001.jpg",
+      "PackagePath": "staticwebassets\\BookImages\\74a89d99-72ba-40b9-a90b-db2454810457-American_gods Neil Gaiman 2001.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Joshwa\\source\\repos\\Books\\Books\\wwwroot\\ProfileImages\\320f558b-c11d-4e86-abd5-75689ef7c363-palliative-care.jpg",
+      "PackagePath": "staticwebassets\\ProfileImages\\320f558b-c11d-4e86-abd5-75689ef7c363-palliative-care.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Joshwa\\source\\repos\\Books\\Books\\wwwroot\\ProfileImages\\user.png",
+      "PackagePath": "staticwebassets\\ProfileImages\\user.png"
     },
     {
       "Id": "C:\\Users\\Joshwa\\source\\repos\\Books\\Books\\wwwroot\\css\\site.css",
@@ -23,6 +39,10 @@
     {
       "Id": "C:\\Users\\Joshwa\\source\\repos\\Books\\Books\\wwwroot\\js\\Categories.js",
       "PackagePath": "staticwebassets\\js\\Categories.js"
+    },
+    {
+      "Id": "C:\\Users\\Joshwa\\source\\repos\\Books\\Books\\wwwroot\\js\\account.js",
+      "PackagePath": "staticwebassets\\js\\account.js"
     },
     {
       "Id": "C:\\Users\\Joshwa\\source\\repos\\Books\\Books\\wwwroot\\js\\site.js",

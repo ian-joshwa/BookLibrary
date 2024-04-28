@@ -11,6 +11,8 @@ namespace Books.DataAccessLayer.Infrastructure.IRepository
 
         IBookRepository Books {  get; }
         ICategoryRepository Categories { get; }
+        IApplicationUserRepository ApplicationUsers { get; }
+        IBooksCheckRepository BooksChecks { get; }
 
         void Save();
 

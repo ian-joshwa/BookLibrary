@@ -4,7 +4,7 @@ using Microsoft.EntityFrameworkCore;
 
 namespace Books.DataAccessLayer.Data
 {
-    public class ApplicationDbContext : IdentityDbContext
+    public class ApplicationDbContext : IdentityDbContext<ApplicationUser>
     {
         public ApplicationDbContext(DbContextOptions options) : base(options)
         {
@@ -14,5 +14,7 @@ namespace Books.DataAccessLayer.Data
         public DbSet<Category> Categories { get; set; }
 
         public DbSet<ApplicationUser> ApplicationUsers { get; set; }
+
+        public DbSet<BooksCheck> BooksChecks { get; set; }
     }
 }

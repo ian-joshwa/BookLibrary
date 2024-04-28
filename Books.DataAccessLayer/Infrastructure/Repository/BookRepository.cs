@@ -19,6 +19,11 @@ namespace Books.DataAccessLayer.Infrastructure.Repository
             _context = context;
         }
 
+        public void DecreaseQuantity(Book book,int quantity)
+        {
+            book.BookQuantity -= quantity;
+        }
+
         public void Update(Book book)
         {
             
@@ -26,11 +31,12 @@ namespace Books.DataAccessLayer.Infrastructure.Repository
             if(bk != null)
             {
                 bk.BookName = book.BookName;
+                bk.Author = book.Author;
+                bk.Description = book.Description;
                 bk.PublishYear = book.PublishYear;
-                bk.CoverPrice = book.CoverPrice;
+                bk.BookQuantity = book.BookQuantity;
                 bk.CategoryId = book.CategoryId;
                 bk.Image = book.Image;
-                bk.Status = book.Status;
                 _context.Books.Update(bk);
             }
         }

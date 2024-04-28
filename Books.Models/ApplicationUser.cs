@@ -16,5 +16,7 @@ namespace Books.Models
         [Required]
         public string LastName { get; set; }
 
+        public string? ProfilePic { get; set; }
+
     }
 }

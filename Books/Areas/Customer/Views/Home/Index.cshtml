@@ -1,22 +1,72 @@
-﻿@model IEnumerable<Book>
+﻿@model IEnumerable<Category>
 
 
-<div class="row">
+<div class="main row">
 
-    @foreach(var book in Model)
-    {
+    <div class="col-3">
 
-        <div class="book-card col-3">
+        <div class="main-left">
+            <div class="categories">
+                <div class="cat active">
+                    <p>Categories</p>
+                    <i class="bi bi-chevron-down"></i>
+                </div>
+                <div class="cat-content cat-content-active">
 
-            <img class="book-card-img" src="@book.Image" alt="@book.Image Image"/>
-            <h3>@book.BookName</h3>
-            <h5>@book.CoverPrice.ToString("0.00")</h5>
+                    <div class="cat-con">
+                        <a href="/Customer/Home/BooksByCategory" class="cat-link cat-link-active">All</a>
+                    </div>
 
-            <a class="btn btn-secondary" >Read More</a>
+                    @foreach(var category in Model)
+                    {
+
+                        <div class="cat-con">
+                            <a href="/Customer/Home/BooksByCategory/@category.CategoryId" class="cat-link">@category.Name</a>
+                        </div>
+
+                    }
+
+                </div>
+            </div>
+
+            <div class="authors">
+                <div class="aut active">
+                    <p>Authors</p>
+                    <i class="bi bi-chevron-down"></i>
+                </div>
+                <div class="aut-content aut-content-active">
+                    <div class="aut-con">
+                        <a href="" class="aut-link">Neil Gaiman</a>
+                    </div>
+
+                    <div class="cat-con">
+                        <a href="" class="aut-link">F Scott Fitzgerald</a>
+                    </div>
+
+                    <div class="cat-con">
+                        <a href="" class="aut-link">Joseph</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <div class="main-right col-9">
+
+        <div class="row">
+            <div class="col-12">
+                <h3 class="main-heading">Books</h3>
+            </div>
+        </div>
+
+        <div class="row books">
 
         </div>
 
-    }
-
+    </div>
 
 </div>
+
+
+<script src="/js/site.js"></script>
+@* <script src="/js/BooksHome.js"></script> *@

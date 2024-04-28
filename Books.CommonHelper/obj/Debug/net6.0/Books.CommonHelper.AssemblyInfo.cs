@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Books.CommonHelper")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2bb0f7f04293b8c4ceee1be224405e0ee3520e1b")]
 [assembly: System.Reflection.AssemblyProductAttribute("Books.CommonHelper")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Books.CommonHelper")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

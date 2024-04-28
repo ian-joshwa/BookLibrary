@@ -1,0 +1,73 @@
+﻿
+
+@model Books.Models.ViewModels.BooksCheckVM
+
+
+<div class="detail-main">
+
+    @* <div class="detail-card">
+        <img src="@Model.Image" class="detail-card-img" alt="">
+        <div class="detail-card-inner">
+            <h3 class="detail-heading">@Model.BookName</h3>
+            <p class="detail-author">Author: @Model.Author</p>
+            <p class="detail-category">Category: @Model.Category.Name</p>
+            <p class="detail-year">Published Year: @Model.PublishYear</p>
+            @if(Model.BookQuantity > 0)
+            {
+                <div class="detail-btns">
+                    <a href="/" class="btn btn-dark">Back to home</a>
+                    <a href="/Customer/Home/BookCheckin/@Model.BookId" class="check-in-btn">Check In</a>
+                </div>
+            }
+            else
+            {
+                <p style="color:rgb(229 23 43 / 83%)">Book Not Available</p>
+                <a href="/" class="btn btn-dark">Back to home</a>
+            }
+            
+        </div>
+    </div> *@
+
+    
+
+    <form method="post">
+
+        <input type="hidden" asp-for="BookCheck.BookId" />
+
+        <div class="detail-card">
+            <img src="@Model.Book.Image" class="detail-card-img" alt="">
+            <div class="detail-card-inner">
+                <h3 class="detail-heading">@Model.Book.BookName</h3>
+                <p class="detail-author">Author: @Model.Book.Author</p>
+                <p class="detail-category">Category: @Model.Book.Category.Name</p>
+                <p class="detail-year">Published Year: @Model.Book.PublishYear</p>
+                @if (Model.IsChecked)
+                {
+                    <p style="color:rgb(229 23 43 / 83%)">Book Already Checked In</p>
+                    <a href="/" class="btn btn-dark">Back to home</a>
+                }
+                else if(Model.Book.BookQuantity <= 0)
+                {
+                    <p style="color:rgb(229 23 43 / 83%)">Book Not Available</p>
+                    <a href="/" class="btn btn-dark">Back to home</a>
+                }
+                else
+                {
+                    <div class="detail-btns">
+                        <a href="/" class="btn btn-dark">Back to home</a>
+                        <button type="submit" class="check-in-btn">Check In</button>
+                    </div>
+                }
+            </div>
+        </div>
+
+    </form>
+
+    <div class="description my-3">
+        @Html.Raw(Model.Book.Description)
+    </div>
+
+</div>
+
+
+

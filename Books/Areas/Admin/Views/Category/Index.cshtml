@@ -1,53 +1,39 @@
-﻿@* @model Books.Models.ViewModels.CategoryVM *@
-
+﻿
 @{
     ViewData["Title"] = "Home Page";
 }
 
 
-<div class="row">
-    <div class="col-6">
-        <h2>Category</h2>
+<div class="admin-page">
+
+    <div class="row mb-4">
+        <div class="admin-title col-6">
+            <h2 class="m-0">Category</h2>
+        </div>
+
+        <div class="admin-add col-6">
+            <a class="admin-btn" asp-controller="Category" asp-action="AddCategory">Add Category</a>
+        </div>
     </div>
 
-    <div class="col-6">
-        <a class="btn btn-primary" asp-controller="Category" asp-action="AddCategory">Add Category</a>
-    </div>
-</div>
+    <div class="row">
 
-<div class="row">
+        <div class="col-12">
 
-    <div class="col-12">
+            <table class="table table-bordered" id="CategoryTable">
 
-        <table class="table table-bordered" id="CategoryTable">
-
-            <thead>
-                <tr>
-                    <th>Category</th>
-                    <th>Action</th>
-                </tr>
-            </thead>
-            @* <tbody>
-
-                @foreach (var category in Model.Categories)
-                {
-
+                <thead>
                     <tr>
-
-                        <td>@category.Name</td>
-                        <td>
-                            <a class="btn btn-primary" asp-controller="Category" asp-action="EditCategory" asp-route-id="@category.CategoryId">Edit</a>
-                            <a class="btn btn-danger" asp-controller="Category" asp-action="DeleteCategory" asp-route-id="@category.CategoryId">Delete</a>
-                        </td>
-
+                        <th>Category</th>
+                        <th>Action</th>
                     </tr>
+                </thead>
+            </table>
 
-                }
-
-            </tbody> *@
-        </table>
+        </div>
 
     </div>
+
 
 </div>
 

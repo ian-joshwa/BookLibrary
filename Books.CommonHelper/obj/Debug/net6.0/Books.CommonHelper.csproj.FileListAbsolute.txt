@@ -10,3 +10,4 @@ C:\Users\Joshwa\source\repos\Books\Books.CommonHelper\obj\Debug\net6.0\Books.Com
 C:\Users\Joshwa\source\repos\Books\Books.CommonHelper\obj\Debug\net6.0\refint\Books.CommonHelper.dll
 C:\Users\Joshwa\source\repos\Books\Books.CommonHelper\obj\Debug\net6.0\Books.CommonHelper.pdb
 C:\Users\Joshwa\source\repos\Books\Books.CommonHelper\obj\Debug\net6.0\ref\Books.CommonHelper.dll
+C:\Users\Joshwa\source\repos\Books\Books.CommonHelper\obj\Debug\net6.0\Books.CommonHelper.sourcelink.json

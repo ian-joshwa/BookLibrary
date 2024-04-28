@@ -1,56 +1,76 @@
 ﻿
 @model Books.Models.ViewModels.BookVM
 
-<div class="row">
+<div class="admin-page">
 
-    <div class="col-12">
+    <div class="row mb-4">
 
-        <h2>Add Book</h2>
+        <div class="col-12">
 
-    </div>
+            <h2 class="admin-title m-0">Add Book</h2>
 
-</div>
-
-<div class="row">
-
-    <div class="col-12">
-
-        <form method="post" enctype="multipart/form-data">
-
-            <label asp-for="Book.BookName">Book Name</label>
-            <input asp-for="Book.BookName" class="form-control" />
-            <span asp-validation-for="Book.BookName"></span>
-
-            <label asp-for="Book.PublishYear">Publish Year</label>
-            <input asp-for="Book.PublishYear" class="form-control" />
-            <span asp-validation-for="Book.PublishYear"></span>
-
-            <label asp-for="Book.CoverPrice">Cover Price</label>
-            <input asp-for="Book.CoverPrice" class="form-control" />
-            <span asp-validation-for="Book.CoverPrice"></span>
-
-            <label asp-for="Book.Image">Book Image</label>
-            <input type="file" name="file" asp-for="Book.Image" class="form-control" />
-            <span asp-validation-for="Book.Image"></span>
-
-            <label asp-for="Book.CategoryId">Category</label>
-            <select asp-for="Book.CategoryId" asp-items="@Model.Categories" class="form-control">
-                <option selected disabled>--Select Category--</option>
-            </select>
-            <span asp-validation-for="Book.CategoryId"></span>
-
-            <button type="submit" class="btn btn-success mt-2">Submit</button>
-
-        </form>
-
-        <a class="btn btn-secondary mt-2" asp-area="Admin" asp-controller="Book" asp-action="Index">Back to list</a>
+        </div>
 
     </div>
 
-</div>
+    <div class="row">
 
+        <div class="col-12">
+
+            <form method="post" enctype="multipart/form-data">
+
+                <label asp-for="Book.BookName">Book Name</label>
+                <input asp-for="Book.BookName" class="form-control" />
+                <span asp-validation-for="Book.BookName"></span>
+
+                <label asp-for="Book.Author" class="mt-3">Author Name</label>
+                <input asp-for="Book.Author" class="form-control" />
+                <span asp-validation-for="Book.Author"></span>
+
+                <label asp-for="Book.Description" class="mt-3">Description</label>
+                <textarea asp-for="Book.Description" class="form-control"></textarea>
+                <span asp-validation-for="Book.Description"></span>
+
+                <label asp-for="Book.PublishYear" class="mt-3">Publish Year</label>
+                <input asp-for="Book.PublishYear" class="form-control" />
+                <span asp-validation-for="Book.PublishYear"></span>
+
+                <label asp-for="Book.BookQuantity" class="mt-3">Book Quantity</label>
+                <input asp-for="Book.BookQuantity" class="form-control" />
+                <span asp-validation-for="Book.BookQuantity"></span>
+
+                <label asp-for="Book.Image" class="mt-3">Book Image</label>
+                <input type="file" name="file" asp-for="Book.Image" class="form-control" />
+                <span asp-validation-for="Book.Image"></span>
+
+                <label asp-for="Book.CategoryId" class="mt-3">Category</label>
+                <select asp-for="Book.CategoryId" asp-items="@Model.Categories" class="form-control">
+                    <option selected disabled>--Select Category--</option>
+                </select>
+                <span asp-validation-for="Book.CategoryId"></span>
+
+                <button type="submit" class="btn btn-success mt-3">Submit</button>
+
+            </form>
+
+            <a class="btn btn-secondary mt-2" asp-area="Admin" asp-controller="Book" asp-action="Index">Back to list</a>
+
+        </div>
+
+    </div>
+
+
+</div>
 
 @section scripts {
+
+    <script>
+
+        tinymce.init({
+            selector: 'textarea'
+        })
+
+    </script>
 
    @{
         <partial name="_ValidationScriptsPartial" />

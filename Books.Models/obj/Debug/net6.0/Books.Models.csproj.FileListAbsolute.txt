@@ -10,3 +10,4 @@ C:\Users\Joshwa\source\repos\Books\Books.Models\obj\Debug\net6.0\refint\Books.Mo
 C:\Users\Joshwa\source\repos\Books\Books.Models\obj\Debug\net6.0\Books.Models.pdb
 C:\Users\Joshwa\source\repos\Books\Books.Models\obj\Debug\net6.0\ref\Books.Models.dll
 C:\Users\Joshwa\source\repos\Books\Books.Models\obj\Debug\net6.0\Books.Models.csproj.AssemblyReference.cache
+C:\Users\Joshwa\source\repos\Books\Books.Models\obj\Debug\net6.0\Books.Models.sourcelink.json

@@ -60,7 +60,6 @@ namespace Books.Areas.Admin.Controllers
                 vm.Book.Image = @"\BookImages\" + filename;
             }
 
-            vm.Book.Status = true;
             if (ModelState.IsValid)
             {
                 _unitofwork.Books.Add(vm.Book);
@@ -125,16 +124,6 @@ namespace Books.Areas.Admin.Controllers
 
             return View(vm);
         }
-
-        //[HttpGet]
-        //public IActionResult DeleteBook(int id)
-        //{
-        //    BookVM vm = new BookVM();
-        //    vm.Book = _unitofwork.Books.Get(x => x.BookId == id);
-        //    vm.Book.Category = _unitofwork.Categories.Get(x => x.CategoryId == vm.Book.CategoryId);
-        //    return View(vm);
-        //}
-
 
         [HttpDelete]
         public IActionResult Delete(int id)

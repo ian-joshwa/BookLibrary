@@ -1,0 +1,148 @@
+﻿@using Books.Models.ViewModels
+@model AccountVM
+
+<div class="admin-page">
+
+    <div class="row">
+
+        <div class="col-3">
+
+            <div class="account-left">
+                
+                <a class="account-links account-link-active">Account</a>
+                <a class="account-links" onclick="ChangeInformation()">Change Information</a>
+                <a class="account-links">Change Password</a>
+                <a class="account-links">Sign Out</a>
+
+            </div>
+
+        </div>
+
+        <div class="col-9 account-request">
+
+
+            @* Account *@
+
+            @* <div class="account-right">
+
+                <div class="account-img">
+                    @if (Model.ProfilePic != null)
+                    {
+                        <img src="@Model.ProfilePic" />
+                    }
+                    else
+                    {
+                        <img src="/ProfileImages/user.png" />
+                    }
+                </div>
+
+                <div class="account-detail">
+                    <div class="detail-inner">
+                        <h4>First Name</h4>
+                        <p>@Model.FirstName</p>
+                    </div>
+
+                    <div class="detail-inner">
+                        <h4>Last Name</h4>
+                        <p>@Model.LastName</p>
+                    </div>
+                </div>
+
+             </div> *@
+
+
+             @* Information Change *@
+
+            @* <form method="post" asp-area="Customer" asp-controller="Home" asp-action="InformationChange" enctype="multipart/form-data">
+
+                <div class="account-right">
+
+                    <div class="account-img">
+                        <div class="acc-img">
+                            @if (Model.ApplicationUser.ProfilePic != null)
+                            {
+                                <img src="@Model.ApplicationUser.ProfilePic" class="ppic" />
+                            }
+                            else
+                            {
+                                <img src="/ProfileImages/user.png" class="ppic" />
+                            }
+                        </div>
+                        <label for="Profile-Pic" class="edit-icon">
+                            <i class="bi bi-pen"></i>
+                        </label>
+                        <input id="Profile-Pic" class="profile-pic" type="file" name="file" accept=".png, .jpg" style="visibility:hidden;"/>
+                    </div>
+
+                    <div class="account-detail">
+                        <div class="detail-inner">
+                            <label asp-for="ApplicationUser.FirstName">First Name</label>
+                            <input asp-for="ApplicationUser.FirstName" class="form-control" />
+                        </div>
+
+                        <div class="detail-inner">
+                            <label asp-for="ApplicationUser.LastName">Last Name</label>
+                            <input asp-for="ApplicationUser.LastName" class="form-control" />
+                        </div>
+                        
+                        <button type="submit" class="btn btn-success">Save</button>
+
+                    </div>
+
+                </div>
+
+            </form>
+ *@d
+
+            @* Password Change *@
+
+            @* <form method="post" asp-area="Customer" asp-controller="Home" asp-action="PasswordChange">
+
+                <div class="account-right">
+
+                    <div class="account-detail">
+
+                        <div class="detail-inner">
+
+                            <label asp-for="Password.CurrentPassword">Current Password</label>
+                            <input asp-for="Password.CurrentPassword" type="password" class="form-control" />
+                            <span asp-validation-for="Password.CurrentPassword" class="text-danger"></span>
+
+                        </div>
+
+                        <div class="detail-inner">
+
+                            <label asp-for="Password.NewPassword">New Password</label>
+                            <input asp-for="Password.NewPassword" type="password" class="form-control" />
+                            <span asp-validation-for="Password.NewPassword" class="text-danger"></span>
+
+                        </div>
+
+                        <div class="detail-inner">
+
+                            <label asp-for="Password.ConfirmPassword">Confirm Password</label>
+                            <input asp-for="Password.ConfirmPassword" type="password" class="form-control" />
+                            <span asp-validation-for="Password.ConfirmPassword" class="text-danger "></span>
+
+                        </div>
+
+                        <button type="submit" class="btn btn-success">Save</button>
+
+                    </div>
+
+                </div>
+
+            </form> *@
+
+        </div>
+
+    </div>
+
+</div>
+
+
+@section scripts {
+
+    <script src="/js/account.js"></script>
+
+}

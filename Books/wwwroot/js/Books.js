@@ -10,20 +10,10 @@ $(document).ready(function () {
         "columns": [
 
             { "data": "bookName" },
+            { "data": "author" },
             { "data": "publishYear" },
-            { "data": "coverPrice" },
+            { "data": "bookQuantity" },
             { "data": "category.name" },
-            {
-                "data": "status",
-                "render": function (data) {
-                    if (data) {
-                        return "Available";
-                    }
-                    else {
-                        return "Not Available";
-                    }
-                }
-            },
             {
                 "data": "bookId",
                 "render": function (data) {
@@ -54,24 +44,32 @@ function RemoveBook(url) {
         confirmButtonText: "Yes, delete it!"
     }).then((result) => {
 
-        $.ajax({
 
-            url: url,
-            type: 'DELETE',
-            success: function (data) {
+        var xmlHttp = new XMLHttpRequest();
 
-                if (data.success) {
+
+        xmlHttp.onreadystatechange = () => {
+
+            if (xmlHttp.readyState == 4 && (xmlHttp.status >= 200 && xmlHttp.status < 400)) {
+
+                var result = JSON.parse(xmlHttp.responseText);
+
+                if (result.success) {
                     bookTable.ajax.reload();
-                    toastr.success(data.message);
+                    toastr.success(result.message);
                 }
                 else {
-                    toastr.error(data.message);
+                    toastr.error(message);
                 }
 
             }
 
+        }
 
-        });
+
+
+        xmlHttp.open('DELETE', url, true);
+        xmlHttp.send();
 
 
     });
